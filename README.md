@@ -2,7 +2,7 @@
  
 A real-time Python code analysis tool with a sleek dark-themed GUI. Paste any Python code and instantly get runtime, memory, complexity and line-by-line profiling results.
  
-![Python](https://img.shields.io/badge/Python-3.13-blue) ![tkinter](https://img.shields.io/badge/GUI-tkinter-green)
+![Python](https://img.shields.io/badge/Python-3.14-blue)![Python](https://img.shields.io/badge/Python-3.13-blue) ![tkinter](https://img.shields.io/badge/GUI-tkinter-green)
  
 ## Features
 - **⏱ Runtime Measurement** — measures exact execution time using `time.perf_counter()`
